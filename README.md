@@ -126,3 +126,5 @@ Project files, prompts, references, staged input/output and generated clips rema
 The H3 recipe is based on the user-supplied [MiniMax H3 Ultimate Workflow](https://theaibriefyt.com/workflows/minimax-h3-ultimate-workflow) from The AI Brief, which credits [vrgamegirl19 / comfyui-vrgamedevgirl](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl) for the original recipe and node pack. AI Music Video Creator is an independent integration, not an official MiniMax or ComfyUI product.
 
 No model weights, original full workflow, third-party custom-node source code, sample songs or personal media are included. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). A repository license has not been selected for the application; review the upstream terms and choose an appropriate license for your own code before publishing.
+
+This project is released under the MIT License. Feel free to use, modify, distribute, and improve it, including for commercial purposes.
