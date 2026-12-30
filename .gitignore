@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+build/
+dist/
+
+# Local config and projects
+.env
+.env.*
+*.log
+*.tmp
+project.json
+project.*.json
+projects/
+assets/
+audio/
+graphs/
+takes/
+montage/
+lyrics_words.json
+karaoke.ass
+music_video*.mp4
+*.v2.*_backup_*.json
+*.before_new_timeline_*.json
+
+# Generated or private media / model weights
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.gguf
+*.mp4
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.aac
+*.webp
+*.png
+*.jpg
+*.jpeg
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

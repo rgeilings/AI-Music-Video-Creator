@@ -1,0 +1,4 @@
+# Optional transcription dependencies for the local Python 3.14 environment.
+# The core application does not require these packages.
+faster-whisper>=1.1,<2
+numpy
