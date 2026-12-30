@@ -127,4 +127,12 @@ The H3 recipe is based on the user-supplied [MiniMax H3 Ultimate Workflow](https
 
 No model weights, original full workflow, third-party custom-node source code, sample songs or personal media are included. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). A repository license has not been selected for the application; review the upstream terms and choose an appropriate license for your own code before publishing.
 
-This project is released under the MIT License. Feel free to use, modify, distribute, and improve it, including for commercial purposes.
+## License
+
+AI Music Video Creator is released under the MIT License.
+
+You are free to use, modify, copy and distribute this
+software, including for commercial purposes.
+
+Third-party components, AI models and model weights
+remain subject to their respective licenses.
